@@ -440,6 +440,9 @@ stub
 ## AX_TITLE_01
 ### The web page should have a title that describes topic or purpose
 
+## AX_TITLE_02
+### The web page title should be concise, without a '/' or '\' or '-', and without a '.' as its last character
+
 stub
 
 # Image
